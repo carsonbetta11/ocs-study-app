@@ -24,3 +24,6 @@ AI grading is optional and uses your own Google AI Studio (Gemini) key. The key 
 ## Use offline
 
 Save `index.html` and open it from your files. It is one self-contained file.
+
+## License
+Created by Chris Frago. Licensed under [CC BY 4.0](LICENSE). Keep the credit line at the bottom of Home.
